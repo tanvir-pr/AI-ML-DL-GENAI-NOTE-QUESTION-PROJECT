@@ -1,0 +1,404 @@
+1. Data Fundamentals
+Data Basics
+What is Data
+Dataset
+Features
+Target Variable
+Observations
+Records
+Labels
+Types of Data
+Structured Data
+Semi-Structured Data
+Unstructured Data
+Feature Types
+Numerical Features
+Continuous
+Discrete
+Categorical Features
+Nominal
+Ordinal
+Datetime Features
+Text Features
+Boolean Features
+Geospatial Features
+Data Formats
+CSV
+Excel
+JSON
+XML
+Parquet
+SQL Tables
+2. Data Collection & Loading
+Data Sources
+CSV Files
+Databases
+APIs
+Web Scraping
+Cloud Storage
+Data Loading
+Pandas
+NumPy
+SQL Integration
+3. Data Understanding
+Dataset Inspection
+Shape
+Columns
+Data Types
+Memory Usage
+Unique Values
+Quick Exploration
+head()
+tail()
+sample()
+describe()
+info()
+Data Quality Assessment
+Missing Values
+Duplicates
+Invalid Values
+Inconsistent Values
+4. Missing Value Analysis
+Missing Data Types
+MCAR
+MAR
+MNAR
+Detection
+isnull()
+Missing Percentage
+Imputation Techniques
+Mean Imputation
+Median Imputation
+Mode Imputation
+Constant Value Imputation
+Forward Fill
+Backward Fill
+Interpolation
+KNN Imputation
+MICE Imputation
+Regression Imputation
+5. Duplicate Data Handling
+Detection
+Duplicate Rows
+Duplicate Columns
+Treatment
+Remove Duplicates
+Aggregate Duplicates
+6. Data Consistency & Cleaning
+Cleaning Tasks
+Typo Correction
+Category Standardization
+Invalid Values
+Inconsistent Labels
+String Cleaning
+Whitespace Removal
+Type Conversion
+String → Numeric
+String → Datetime
+Numeric → Category
+7. Exploratory Data Analysis (EDA)
+Univariate Analysis
+Numerical Features
+Histogram
+KDE Plot
+Boxplot
+Violin Plot
+Density Plot
+QQ Plot
+Categorical Features
+Count Plot
+Bar Plot
+Pie Chart
+Frequency Distribution
+Bivariate Analysis
+Numerical vs Numerical
+Scatter Plot
+Correlation
+Covariance
+Numerical vs Categorical
+Box Plot
+Violin Plot
+Group Analysis
+Categorical vs Categorical
+Crosstab
+Stacked Bar Chart
+Chi-Square Analysis
+Multivariate Analysis
+Pair Plot
+Heatmap
+Correlation Matrix
+Parallel Coordinates
+Cluster Visualization
+Feature Interaction Analysis
+8. Statistical Analysis
+Central Tendency
+Mean
+Median
+Mode
+Dispersion
+Range
+Variance
+Standard Deviation
+IQR
+Shape of Distribution
+Skewness
+Kurtosis
+Relationship Metrics
+Covariance
+Correlation
+Correlation Types
+Pearson
+Spearman
+Kendall
+9. Probability & Distributions
+Probability
+Probability Basics
+Conditional Probability
+Bayes Theorem
+P(A∣B)=
+P(B)
+P(B∣A)P(A)
+	​
+
+P(A)
+P(B∣A)
+P(B∣¬A)
+P(A∣B)=
+P(B)
+P(B∣A)P(A)
+	​
+
+≈0.68,P(B)≈0.25
+P(B)=0.25
+P(B|A)P(A)=0.17
+P(A|B)~0.68
+Posterior = useful evidence / total evidence
+Distributions
+Normal Distribution
+Uniform Distribution
+Binomial Distribution
+Poisson Distribution
+Exponential Distribution
+Log Normal Distribution
+10. Hypothesis Testing
+Concepts
+Null Hypothesis
+Alternative Hypothesis
+P-Value
+Significance Level
+Confidence Interval
+Tests
+Z-Test
+T-Test
+ANOVA
+Chi-Square Test
+Mann-Whitney U Test
+Kruskal-Wallis Test
+11. Outlier Detection & Treatment
+Detection
+IQR Method
+Z-Score Method
+Modified Z-Score
+Percentile Method
+Box Plot Method
+Advanced Detection
+Isolation Forest
+DBSCAN
+Local Outlier Factor (LOF)
+Treatment
+Removal
+Capping
+Winsorization
+Transformation
+12. Feature Engineering
+Feature Creation
+Mathematical Features
+Aggregated Features
+Interaction Features
+Datetime Features
+Year
+Month
+Day
+Week
+Quarter
+Day of Week
+Weekend Indicator
+Holiday Features
+Time Series Features
+Lag Features
+Rolling Features
+Expanding Features
+Text Features
+Tokenization
+Stopword Removal
+Stemming
+Lemmatization
+N-Grams
+Bag of Words
+TF-IDF
+13. Feature Transformation
+Numerical Transformation
+Log Transformation
+Square Root Transformation
+Reciprocal Transformation
+Power Transformation
+Advanced Transformation
+Box-Cox
+Yeo-Johnson
+Binning
+Equal Width Binning
+Equal Frequency Binning
+14. Encoding Categorical Variables
+Basic Encoding
+Label Encoding
+Ordinal Encoding
+One Hot Encoding
+Advanced Encoding
+Binary Encoding
+Frequency Encoding
+Count Encoding
+Target Encoding
+Leave One Out Encoding
+CatBoost Encoding
+Hash Encoding
+15. Feature Scaling
+Scaling Methods
+MinMaxScaler
+StandardScaler
+RobustScaler
+MaxAbsScaler
+Unit Vector Scaling
+16. Feature Selection
+Filter Methods
+Variance Threshold
+Correlation Filter
+Chi-Square
+Mutual Information
+Wrapper Methods
+Forward Selection
+Backward Elimination
+Recursive Feature Elimination (RFE)
+Embedded Methods
+Lasso
+Ridge
+Elastic Net
+Tree-Based Importance
+17. Multicollinearity
+VIF (Variance Inflation Factor)
+Correlation Analysis
+Feature Removal
+18. Handling Imbalanced Data
+Analysis
+Class Distribution
+Techniques
+Random Oversampling
+Random Undersampling
+SMOTE
+Borderline SMOTE
+ADASYN
+SMOTEENN
+SMOTETomek
+19. Dimensionality Reduction
+Linear Methods
+PCA
+
+z
+i
+	​
+
+=w
+i
+T
+	​
+
+x
+
+LDA
+Non-Linear Methods
+Kernel PCA
+t-SNE
+UMAP
+20. Data Splitting
+Methods
+Train-Test Split
+Validation Set
+Holdout Validation
+Cross Validation
+K-Fold
+Stratified K-Fold
+Leave One Out CV
+Time Series Split
+21. Data Leakage
+Types
+Target Leakage
+Train-Test Leakage
+Temporal Leakage
+Prevention
+Proper Splitting
+Pipeline Usage
+22. Pipeline Building
+Scikit-Learn
+Pipeline
+ColumnTransformer
+Custom Transformers
+End-to-End Pipeline
+Preprocessing Pipeline
+Training Pipeline
+Inference Pipeline
+23. Automated EDA Tools
+Pandas Profiling / YData Profiling
+Sweetviz
+AutoViz
+D-Tale
+24. Advanced EDA & Monitoring
+Data Drift
+Feature Drift
+Concept Drift
+Monitoring
+Data Quality Monitoring
+Data Validation
+Metrics
+PSI (Population Stability Index)
+25. Explainability (Related to EDA)
+Feature Importance
+Permutation Importance
+SHAP Basics
+LIME Basics
+26. Industry-Level Data Engineering Concepts
+Data Versioning
+Feature Store Basics
+Data Lineage
+Data Validation Frameworks
+Batch vs Streaming Data
+ETL Basics
+ELT Basics
+27. Visualization Libraries
+Matplotlib
+Line Plot
+Bar Plot
+Histogram
+Scatter Plot
+Seaborn
+Heatmap
+Pairplot
+Boxplot
+Violinplot
+Jointplot
+Plotly
+Interactive Charts
+Dashboards
+28. Pandas (Must Know for Preprocessing)
+Data Manipulation
+Indexing
+Selection
+Filtering
+Sorting
+Aggregation
+GroupBy
+Pivot Table
+Merge
+Join
+Concat
+Window Functions
+Rolling
+Expanding

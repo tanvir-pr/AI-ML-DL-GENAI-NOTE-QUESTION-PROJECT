@@ -1,0 +1,195 @@
+Machine_Learning
+│
+├── 01_ML_Fundamentals
+│   ├── What is ML
+│   ├── AI vs ML vs DL
+│   ├── ML Workflow
+│   ├── Supervised Learning
+│   ├── Unsupervised Learning
+│   ├── Semi-Supervised Learning
+│   └── Reinforcement Learning
+│
+├── 02_Regression
+│   │
+│   ├── Linear Regression
+│   │   ├── Simple Linear Regression
+│   │   ├── Multiple Linear Regression
+│   │   ├── Assumptions
+│   │   ├── Gradient Descent
+│   │   └── Cost Function
+│   │
+│   ├── Polynomial Regression
+│   │
+│   ├── Regularization
+│   │   ├── Ridge Regression
+│   │   ├── Lasso Regression
+│   │   └── ElasticNet
+│   │
+│   └── Regression Metrics
+│       ├── MAE
+│       ├── MSE
+│       ├── RMSE
+│       ├── R² Score
+│       └── Adjusted R²
+│
+├── 03_Classification
+│   │
+│   ├── Logistic Regression
+│   │   ├── Sigmoid Function
+│   │   ├── Decision Boundary
+│   │   ├── Binary Classification
+│   │   └── Multi-class Classification
+│   │
+│   └── Classification Metrics
+│       ├── Confusion Matrix
+│       ├── Accuracy
+│       ├── Precision
+│       ├── Recall
+│       ├── F1 Score
+│       ├── ROC Curve
+│       ├── ROC-AUC
+│       └── PR Curve
+│
+├── 04_KNN
+│   ├── Euclidean Distance
+│   ├── Manhattan Distance
+│   ├── Minkowski Distance
+│   ├── Choosing K
+│   └── Curse of Dimensionality
+│
+├── 05_Naive_Bayes
+│   ├── Bayes Theorem
+│   ├── Conditional Probability
+│   ├── Gaussian Naive Bayes
+│   ├── Multinomial Naive Bayes
+│   └── Bernoulli Naive Bayes
+│
+├── 06_SVM
+│   ├── Hyperplane
+│   ├── Margin
+│   ├── Support Vectors
+│   ├── Kernel Trick
+│   ├── Linear Kernel
+│   ├── Polynomial Kernel
+│   ├── RBF Kernel
+│   └── Sigmoid Kernel
+│
+├── 07_Decision_Tree
+│   ├── Entropy
+│   ├── Gini Index
+│   ├── Information Gain
+│   ├── Tree Pruning
+│   ├── Decision Tree Classifier
+│   └── Decision Tree Regressor
+│
+├── 08_Random_Forest
+│   ├── Bootstrap Sampling
+│   ├── Bagging
+│   ├── OOB Score
+│   ├── Feature Importance
+│   ├── Random Forest Classifier
+│   └── Random Forest Regressor
+│
+├── 09_Ensemble_Learning
+│   │
+│   ├── Bagging
+│   │   ├── Bagging Classifier
+│   │   └── Bagging Regressor
+│   │
+│   ├── Boosting
+│   │   ├── AdaBoost
+│   │   ├── Gradient Boosting
+│   │   ├── XGBoost
+│   │   ├── LightGBM
+│   │   └── CatBoost
+│   │
+│   ├── Voting Ensemble
+│   └── Stacking Ensemble
+│
+├── 10_Unsupervised_Learning
+│   │
+│   ├── Clustering
+│   │   ├── K-Means
+│   │   ├── Inertia
+│   │   ├── Elbow Method
+│   │   ├── Silhouette Score
+│   │   ├── Hierarchical Clustering
+│   │   ├── Dendrogram
+│   │   ├── Agglomerative Clustering
+│   │   └── DBSCAN
+│   │
+│   └── Dimensionality Reduction
+│       ├── PCA
+│       ├── Eigenvalues
+│       ├── Eigenvectors
+│       ├── Explained Variance
+│       ├── Kernel PCA
+│       ├── t-SNE
+│       └── UMAP
+│
+├── 11_Model_Validation
+│   ├── Train-Test Split
+│   ├── Cross Validation
+│   ├── K-Fold
+│   ├── Stratified K-Fold
+│   ├── Leave-One-Out CV
+│   └── Time Series Split
+│
+├── 12_Hyperparameter_Tuning
+│   ├── GridSearchCV
+│   ├── RandomizedSearchCV
+│   └── Bayesian Optimization
+│
+├── 13_Feature_Selection
+│   │
+│   ├── Filter Methods
+│   │   ├── Correlation
+│   │   ├── Chi-Square
+│   │   └── Mutual Information
+│   │
+│   ├── Wrapper Methods
+│   │   ├── Forward Selection
+│   │   ├── Backward Elimination
+│   │   └── RFE
+│   │
+│   └── Embedded Methods
+│       ├── Lasso
+│       └── Tree Feature Importance
+│
+├── 14_Imbalanced_Data
+│   ├── Random Oversampling
+│   ├── Random Undersampling
+│   ├── SMOTE
+│   ├── ADASYN
+│   ├── SMOTEENN
+│   └── SMOTETomek
+│
+├── 15_Advanced_ML
+│   ├── Bias vs Variance
+│   ├── Underfitting
+│   ├── Overfitting
+│   ├── Learning Curves
+│   ├── Data Leakage
+│   ├── Calibration
+│   ├── Threshold Tuning
+│   ├── SHAP
+│   ├── LIME
+│   └── Permutation Importance
+│
+├── 16_Time_Series_ML
+│   ├── Trend
+│   ├── Seasonality
+│   ├── Noise
+│   ├── Lag Features
+│   ├── Rolling Features
+│   ├── ARIMA
+│   ├── SARIMA
+│   ├── Prophet
+│   └── XGBoost Time Series
+│
+└── 17_Projects
+    ├── House Price Prediction
+    ├── Customer Churn Prediction
+    ├── Customer Segmentation
+    ├── XGBoost Project
+    └── End-to-End ML Project
